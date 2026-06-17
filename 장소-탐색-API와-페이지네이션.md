@@ -1,4 +1,4 @@
-# 주제 3. 장소 탐색 API와 페이지네이션
+# 장소 탐색 API와 페이지네이션
 
 > 장소 탐색 API에서 일반 목록 조회와 무한 스크롤의 요구사항을 분리해 Offset Pagination과 Cursor Pagination을 각각 구현했습니다. Cursor 방식은 `createdtime`과 `contentid`를 복합 정렬 키로 사용해 안정적인 다음 페이지 조회가 가능하도록 했습니다.
 
