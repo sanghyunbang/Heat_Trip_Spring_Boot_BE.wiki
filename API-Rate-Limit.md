@@ -1,4 +1,4 @@
-# 주제 7. API Rate Limit
+# API Rate Limit
 
 > 인증, 검색, 추천, 업로드 API별로 bucket을 분리한 인메모리 rate limit 필터를 구현해 기본적인 오남용 방어 로직을 적용했습니다.
 
